@@ -168,6 +168,11 @@ img{max-width:100%}
 .letter p{font-family:var(--serif);font-size:clamp(17.5px,4.9vw,21px);line-height:2.05;
   color:var(--ink);margin:0 0 .72em}
 .letter p:last-of-type{color:var(--wine);font-weight:700}
+.arrowbtn{width:48px;height:48px;border-radius:50%;border:1px solid rgba(201,162,94,.6);background:linear-gradient(160deg,#FBF1E1,#EFDCC0);color:#7A3B2A;display:grid;place-items:center;cursor:pointer;font-size:20px;line-height:1;margin-top:4px}
+.arrowbtn:active{transform:scale(.95)}
+.bday{display:flex;flex-direction:column;align-items:center;gap:10px}
+.cake{width:min(62vw,220px);height:auto;margin:2px 0 6px}
+.bday-date{font-family:var(--serif);font-weight:700;font-size:clamp(26px,7.4vw,34px);color:var(--wine);margin:2px 0 0}
 .letter-head{font-family:var(--serif);font-weight:700;font-size:clamp(30px,9vw,42px);color:var(--wine);margin:0 0 2px;letter-spacing:.01em}
 .seal.small{position:relative;left:auto;top:auto;transform:none;width:52px;height:52px;margin:14px auto 0}
 
@@ -245,20 +250,38 @@ img{max-width:100%}
   </div>
 </section>
 
-<section class="page" id="p3">
+<section class="page" id="p4">
   <div class="inner">
-    <h2 class="title">أيامنا سوا<small>TOGETHER FOR</small></h2>
-    <div class="boxes">
-      <div class="box"><b id="d">0</b><span>يوم</span></div>
-      <div class="box"><b id="h">00</b><span>ساعة</span></div>
-      <div class="box"><b id="m">00</b><span>دقيقة</span></div>
-      <div class="box"><b id="s">00</b><span>ثانية</span></div>
+    <div class="lace">
+      <svg class="corner tl" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><path d="M2 26C2 12 12 2 26 2"/><path d="M8 30C8 18 18 8 30 8"/><circle cx="10" cy="10" r="2.2"/><path d="M18 30c0-6 4-10 10-10"/></svg>
+      <svg class="corner tr" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><path d="M2 26C2 12 12 2 26 2"/><path d="M8 30C8 18 18 8 30 8"/><circle cx="10" cy="10" r="2.2"/><path d="M18 30c0-6 4-10 10-10"/></svg>
+      <svg class="corner bl" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><path d="M2 26C2 12 12 2 26 2"/><path d="M8 30C8 18 18 8 30 8"/><circle cx="10" cy="10" r="2.2"/><path d="M18 30c0-6 4-10 10-10"/></svg>
+      <svg class="corner br" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><path d="M2 26C2 12 12 2 26 2"/><path d="M8 30C8 18 18 8 30 8"/><circle cx="10" cy="10" r="2.2"/><path d="M18 30c0-6 4-10 10-10"/></svg>
+      <div class="lace-in bday">
+        <svg class="cake" viewBox="0 0 240 200" aria-hidden="true">
+          <ellipse cx="120" cy="180" rx="88" ry="11" fill="#E4CDAC" opacity=".5"/>
+          <rect x="36" y="120" width="168" height="56" rx="10" fill="#FBF2E2" stroke="#D9BE94" stroke-width="2"/>
+          <rect x="36" y="120" width="168" height="15" rx="7" fill="#8E3247"/>
+          <circle cx="56" cy="137" r="7" fill="#8E3247"/><circle cx="80" cy="139" r="6" fill="#8E3247"/>
+          <circle cx="104" cy="137" r="7" fill="#8E3247"/><circle cx="128" cy="139" r="6" fill="#8E3247"/>
+          <circle cx="152" cy="137" r="7" fill="#8E3247"/><circle cx="176" cy="139" r="6" fill="#8E3247"/>
+          <circle cx="196" cy="137" r="6" fill="#8E3247"/>
+          <rect x="64" y="78" width="112" height="44" rx="8" fill="#FFFBF3" stroke="#D9BE94" stroke-width="2"/>
+          <rect x="64" y="78" width="112" height="13" rx="6" fill="#8E3247"/>
+          <circle cx="82" cy="93" r="6" fill="#8E3247"/><circle cx="104" cy="95" r="5" fill="#8E3247"/>
+          <circle cx="126" cy="93" r="6" fill="#8E3247"/><circle cx="148" cy="95" r="5" fill="#8E3247"/>
+          <circle cx="166" cy="93" r="6" fill="#8E3247"/>
+          <rect x="116" y="46" width="8" height="32" rx="3" fill="#EBD3A2" stroke="#C9A25E" stroke-width="1.6"/>
+          <ellipse cx="120" cy="37" rx="6" ry="9" fill="#FFB369"/>
+          <ellipse cx="120" cy="39" rx="3" ry="5" fill="#FFE8BE"/>
+          <path d="M52 176c0-4 3-7 7-7s7 3 7 7c0 6-7 12-7 12s-7-6-7-12z" fill="#C4778A" opacity=".55"/>
+          <path d="M174 176c0-4 3-7 7-7s7 3 7 7c0 6-7 12-7 12s-7-6-7-12z" fill="#C4778A" opacity=".55"/>
+        </svg>
+        <p class="bday-date" id="bday">27 ديسمبر</p>
+        <div class="rule"><svg viewBox="0 0 32 29" fill="currentColor" aria-hidden="true"><path d="M16 29S0 18.6 0 9.4C0 4.2 4.2 0 9.4 0 12.5 0 15.1 1.6 16 3.4 16.9 1.6 19.5 0 22.6 0 27.8 0 32 4.2 32 9.4 32 18.6 16 29 16 29Z"/></svg></div>
+        <button class="arrowbtn" data-go="4" aria-label="كمّل">&#8592;</button>
+      </div>
     </div>
-    <p class="since" id="since">من أول ما فتحتي الرسالة</p>
-    <div class="seal small" aria-hidden="true"><div class="wax"></div>
-      <svg viewBox="0 0 32 29" fill="currentColor"><path d="M16 29S0 18.6 0 9.4C0 4.2 4.2 0 9.4 0 12.5 0 15.1 1.6 16 3.4 16.9 1.6 19.5 0 22.6 0 27.8 0 32 4.2 32 9.4 32 18.6 16 29 16 29Z"/></svg>
-    </div>
-    <button class="btn" data-go="4">آخر حاجة</button>
   </div>
 </section>
 
@@ -287,6 +310,7 @@ img{max-width:100%}
 
 </div>
 <script>
+var BDAY='27 ديسمبر';
 var DATA={
   /* ---- PLACEHOLDER: the date the counter runs from. Change this one line. ---- */
   since:'2025-07-21T00:00:00'
@@ -296,6 +320,7 @@ var ENC='SRVdV0ZEV0UQDRFpEOmx7rYX6YHrtuqeEu656pXptO+Y7rsS6ofrveqf6ZsS6bjvlRfpmOu
 (function(){
   var d=document, $=function(s){return d.querySelector(s)};
   var pages=[].slice.call(d.querySelectorAll('.page'));
+  var bd=d.getElementById('bday'); if(bd) bd.textContent=BDAY;
   var cur=0, unlocked=false;
 
   function go(n){
@@ -305,7 +330,6 @@ var ENC='SRVdV0ZEV0UQDRFpEOmx7rYX6YHrtuqeEu656pXptO+Y7rsS6ofrveqf6ZsS6bjvlRfpmOu
     pages[cur].classList.add('on');
     pages[cur].scrollTop=0;
     if(n===2) initAlbum();
-    if(n===3) tick();
   }
   [].slice.call(d.querySelectorAll('[data-go]')).forEach(function(b){
     b.addEventListener('click',function(){go(+b.getAttribute('data-go'))});
@@ -373,26 +397,6 @@ var ENC='SRVdV0ZEV0UQDRFpEOmx7rYX6YHrtuqeEu656pXptO+Y7rsS6ofrveqf6ZsS6bjvlRfpmOu
       upd();
     }
   }
-
-  /* ---------- counter ---------- */
-  var since=(function(){
-    var t=0;
-    try{ t=parseInt(localStorage.getItem('tota-t0')||'0',10); }catch(e){}
-    if(!t){ t=Date.now(); try{ localStorage.setItem('tota-t0',String(t)); }catch(e){} }
-    return t;
-  })(), tEls={d:$('#d'),h:$('#h'),m:$('#m'),s:$('#s')};
-  var MONTHS=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
-
-  function pad(n){return n<10?'0'+n:''+n}
-  function tick(){
-    var diff=Math.max(0,Date.now()-since);
-    var sec=Math.floor(diff/1000);
-    tEls.d.textContent=Math.floor(sec/86400);
-    tEls.h.textContent=pad(Math.floor(sec%86400/3600));
-    tEls.m.textContent=pad(Math.floor(sec%3600/60));
-    tEls.s.textContent=pad(sec%60);
-  }
-  setInterval(function(){ if(pages[3].classList.contains('on')) tick(); },1000);
 
   /* ---------- dates + letter + captions (decoded with the secret word) ---------- */
   function fill(key){
