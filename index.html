@@ -133,6 +133,8 @@ img{max-width:100%}
   box-shadow:0 16px 26px -14px rgba(0,0,0,.75),0 0 0 1px rgba(201,162,94,.4)}
 .ph img{display:block;width:100%;height:auto;border-radius:1px;background:#E8D7BF}
 .ph figcaption{font-family:var(--serif);font-size:13px;color:#8A6440;padding:7px 0 9px;text-align:center}
+.spread.solo{grid-template-columns:1fr}
+.ph.solo{transform:rotate(-1.6deg);width:100%}
 .ph.a{transform:rotate(-2.1deg)}
 .ph.b{transform:rotate(1.7deg)}
 .ph.full img{aspect-ratio:auto;object-fit:contain}
@@ -231,12 +233,7 @@ img{max-width:100%}
   <div class="inner">
     <h2 class="title">ذاكرتنا سوا<small>OUR MEMORIES</small></h2>
     <div class="album" id="album">
-<div class="spread"><figure class="ph a full"><img src="01.jpg" width="860" height="1409" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure><figure class="ph b"><img src="02.jpg" width="612" height="820" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure></div>
-<div class="spread"><figure class="ph a"><img src="03.jpg" width="615" height="820" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure><figure class="ph b"><img src="04.jpg" width="615" height="820" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure></div>
-<div class="spread"><figure class="ph a"><img src="05.jpg" width="615" height="820" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure><figure class="ph b"><img src="06.jpg" width="615" height="820" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure></div>
-<div class="spread"><figure class="ph a"><img src="07.jpg" width="615" height="820" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure><figure class="ph b"><img src="08.jpg" width="620" height="644" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure></div>
-<div class="spread"><figure class="ph a"><img src="09.jpg" width="620" height="646" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure><figure class="ph b"><img src="10.jpg" width="620" height="751" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure></div>
-<div class="spread"><figure class="ph a"><img src="11.jpg" width="620" height="754" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure><figure class="ph b"><img src="12.jpg" width="620" height="720" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure></div>
+<div class="spread solo"><figure class="ph full solo"><img src="01.jpg" width="860" height="1409" alt="" loading="lazy" decoding="async"><figcaption></figcaption></figure></div>
     </div>
     <div class="nav">
       <button id="prev" aria-label="السابق">›</button>
@@ -257,24 +254,11 @@ img{max-width:100%}
       <div class="box"><b id="m">00</b><span>دقيقة</span></div>
       <div class="box"><b id="s">00</b><span>ثانية</span></div>
     </div>
-    <p class="since" id="since">سوا من 21 يوليو 2025</p>
+    <p class="since" id="since">من أول ما فتحتي الرسالة</p>
     <div class="seal small" aria-hidden="true"><div class="wax"></div>
       <svg viewBox="0 0 32 29" fill="currentColor"><path d="M16 29S0 18.6 0 9.4C0 4.2 4.2 0 9.4 0 12.5 0 15.1 1.6 16 3.4 16.9 1.6 19.5 0 22.6 0 27.8 0 32 4.2 32 9.4 32 18.6 16 29 16 29Z"/></svg>
     </div>
-    <button class="btn" data-go="4">كمّل</button>
-  </div>
-</section>
-
-<section class="page" id="p4">
-  <div class="inner">
-    <h2 class="title">تواريخ مش هتنساها<small>DATES</small></h2>
-    <div class="dates" id="dates"></div>
-    <div class="seal small" aria-hidden="true"><div class="wax"></div>
-      <svg viewBox="0 0 32 29" fill="currentColor"><path d="M16 29S0 18.6 0 9.4C0 4.2 4.2 0 9.4 0 12.5 0 15.1 1.6 16 3.4 16.9 1.6 19.5 0 22.6 0 27.8 0 32 4.2 32 9.4 32 18.6 16 29 16 29Z"/></svg>
-    </div>
-    <button class="btn" data-go="5">آخر حاجة
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
-    </button>
+    <button class="btn" data-go="4">آخر حاجة</button>
   </div>
 </section>
 
@@ -307,7 +291,7 @@ var DATA={
   /* ---- PLACEHOLDER: the date the counter runs from. Change this one line. ---- */
   since:'2025-07-21T00:00:00'
 };
-var ENC='SRVdV0ZEV0UQDRFpEOmx7rYX6YHrtuqeEu656pXptO+Y7rsS6ofrveqf6ZsS6bjvlRfpmOu46p3rsOm+Eum67rHutRLqg+ux6p4R67role6075vruBDqlOqb6LfrtBLuuu+S6p/ptBfrtei26pgcFR4XE+u46JUX6obpmhLole6274LrtOibF+qQ6LbqnOqY673pneqZEu637rcS6onrsuqG6LES6Jjuse6567QQ67Lrs+i46pfrseqeEeuz6IPvn++YEuu467Hqm+mV6p0S7rrvh+qf6bEX67LotBLpsO6275nrsei+F+u/6Zjqneu167XouBLps+647rbqlRDrtOuzEeqf6JXvnu+YEuu267bqhOixEumz7rjutuqVHhAbEhXpg+qY67HqkBHruOic7rbuu+ux6bgX6pjpleu667LrvOmVEum375rvguu66IXvmxfouuu167Hrv+mD6pkS75/uu+qV6JsX67TothLole627rXruBDqmuu/6ZXrtOu967TouOq8Eu6675vrs+iE7rbuuxLqneuz67/pmxLpuu+D7rnqn+mxF+qb6Lfruuuz6p4R67Hone61GRMeEhLqjuu96Z0S6bfuuO616pXonRfqhOmL67rqmBLuu+qVEOqd67/pmOqZEtWvk96KvcCtubAVbB4SElFWQkQTCBJrEO6275zqiuibFR4XE+qE6J/use+YEB4QEO+a7rbqnuibFR4XE+uz6IPvnxUdEhDptu647rUQHhAQ7rDviOqd6JsVHhcT6ofomu+V75wQHhAQ75/usuqV6bjvmxUdEhDomu+f74AQHhAQ74bvm+qVEh4XEO636orog++bFR0SEOiI74PuueqaEm8bEhVVU0ZVQRUIF2pJEEQQDRIV6ZHruOuzEu606oPomxfqg+i667Hqneu0Eeuz6bjute+WEB4QEFMQDREQAAES7rfvluu46boXAAcDBxBNHhdJFUUQCBAQ75Huueu2EOqZ6obouuqc6p4S7rXruOm075UX6YHruOqQEBsREFYSCBcQBgIS67rrseqQ6LjqgRIFAgUHEE8cEkwQQxMIEhLrtuqQ6LHqgeqeEu+W67bpuO667rQS6p/rsBAbERBWEggXEA4R6pHomu+D7rvrthAABwABE09vTQ==';
+var ENC='SRVdV0ZEV0UQDRFpEOmx7rYX6YHrtuqeEu656pXptO+Y7rsS6ofrveqf6ZsS6bjvlRfpmOu46p3rsOm+Eum67rHutRLqg+ux6p4R67role6075vruBDqlOqb6LfrtBLuuu+S6p/ptBfrtei26pgcFR4XE+u46JUX6obpmhLole6274LrtOibF+qQ6LbqnOqY673pneqZEu637rcS6onrsuqG6LES6Jjuse6567QQ67Lrs+i46pfrseqeEeuz6IPvn++YEuu467Hqm+mV6p0S7rrvh+qf6bEX67LotBLpsO6275nrsei+F+u/6Zjqneu167XouBLps+647rbqlRDrtOuzEeqf6JXvnu+YEuu267bqhOixEumz7rjutuqVHhAbEhXpg+qY67HqkBHruOic7rbuu+ux6bgX6pjpleu667LrvOmVEum375rvguu66IXvmxfouuu167Hrv+mD6pkS75/uu+qV6JsX67TothLole627rXruBDqmuu/6ZXrtOu967TouOq8Eu6675vrs+iE7rbuuxLqneuz67/pmxLpuu+D7rnqn+mxF+qb6Lfruuuz6p4R67Hone61GRMeEhLqjuu96Z0S6bfuuO616pXonRfqhOmL67rqmBLuu+qVEOqd67/pmOqZEtWvk96KvcCtubAVbB4SElFWQkQTCBJrEO6275zqiuibFW8bERBWUUZSQRULEmltTw==';
 
 (function(){
   var d=document, $=function(s){return d.querySelector(s)};
@@ -362,9 +346,11 @@ var ENC='SRVdV0ZEV0UQDRFpEOmx7rYX6YHrtuqeEu656pXptO+Y7rsS6ofrveqf6ZsS6bjvlRfpmOu
     if(!built){
       built=true;
       spreads[0].classList.add('on');
+      var solo=spreads.length<2;
+      if(solo){ document.querySelector('.nav').style.display='none'; }
       function upd(){
         spreads.forEach(function(s,i){s.classList.toggle('on',i===si)});
-        cnt.textContent=(si+1)+' / '+spreads.length;
+        cnt.textContent=solo?'':(si+1)+' / '+spreads.length;
         prev.disabled=si===0; next.disabled=si===spreads.length-1;
         if(si===spreads.length-1) toC.hidden=false;
       }
@@ -389,12 +375,14 @@ var ENC='SRVdV0ZEV0UQDRFpEOmx7rYX6YHrtuqeEu656pXptO+Y7rsS6ofrveqf6ZsS6bjvlRfpmOu
   }
 
   /* ---------- counter ---------- */
-  var since=new Date(DATA.since).getTime(), tEls={d:$('#d'),h:$('#h'),m:$('#m'),s:$('#s')};
+  var since=(function(){
+    var t=0;
+    try{ t=parseInt(localStorage.getItem('tota-t0')||'0',10); }catch(e){}
+    if(!t){ t=Date.now(); try{ localStorage.setItem('tota-t0',String(t)); }catch(e){} }
+    return t;
+  })(), tEls={d:$('#d'),h:$('#h'),m:$('#m'),s:$('#s')};
   var MONTHS=['يناير','فبراير','مارس','أبريل','مايو','يونيو','يوليو','أغسطس','سبتمبر','أكتوبر','نوفمبر','ديسمبر'];
-  (function(){
-    var dt=new Date(since);
-    $('#since').textContent='سوا من '+dt.getDate()+' '+MONTHS[dt.getMonth()]+' '+dt.getFullYear();
-  })();
+
   function pad(n){return n<10?'0'+n:''+n}
   function tick(){
     var diff=Math.max(0,Date.now()-since);
